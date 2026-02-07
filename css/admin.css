@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+
+}
+body{
+    background-color: rgba(255, 255, 255, 0.7);
+}
+.wrapper{
+    
+    padding: 1%;
+    width: 80%;
+    margin: 0 auto;
+}
+.text-center{
+    text-align: center;
+}
+.clearfix{
+    float: none;
+    clear: both;
+}
+.tbl-full{
+    width: 100%;
+}
+.tbl-30{
+    width: 50%;
+    
+}
+table tr th{
+    border-bottom: 1px solid black;
+    padding: 1%;
+    text-align: left;
+}
+table tr  td{
+    padding: 1%;
+}
+.error-msg {
+    color: red;
+    margin-top: 10px;
+}
+.btn-add{
+    background-color: black;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 23px;
+}
+.btn-add:hover{
+    color: #636e72;
+}
+.btn-update{
+    background-color: black;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 23px;
+}
+.btn-update:hover{
+    color: #636e72;
+}
+.btn-delete{
+    background-color: black;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 23px;
+}
+.btn-delete:hover{
+    color: #636e72;
+    text-decoration: none;
+}
+
+
+/*top*/
+.top{
+    background: url(../images/simple.jpg);
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+    font-size: 1.5rem;
+}
+.top ul{
+    list-style-type: none;
+
+}
+.top li{
+    
+    display: inline;
+    padding: 1%;
+}
+.top ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #2d3436;
+}
+.top ul li a:hover{
+    color: #636e72;
+
+}
+/*mid*/
+.mid{
+    padding: 3% 0;
+    background-color: #dfe6e9;
+    background-image: url('//images/pic1.jpg');
+}
+.col-4{
+    
+    width: 17%;
+    background-color: white;
+    margin: 2%;
+    padding: 2%;
+    float: left;
+}
+/*buttom*/
+.buttom{
+    background-image: url(../images/simple.jpg);
+}
+.buttom li{
+    list-style-type: none;
+}
+.buttom ul li {
+    display: inline;
+    padding: 1%;
+    color: #2d3436;
+}
+/*LOGIN SYSTEM CSS FOR ADMIN ONLY*/

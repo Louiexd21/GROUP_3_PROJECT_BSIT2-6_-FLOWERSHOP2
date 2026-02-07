@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Feedback Carousel</title>
+    <style>
+        body {
+            background-color: #404040;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .carousel-container {
+            max-width: 600px;
+            margin: 20px auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .carousel-inner {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .feedback-container {
+            min-width: 100%;
+            background-color: #333;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        .feedback-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .profile-picture {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid #FF69B4;
+        }
+
+        .profile-picture img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .user-name {
+            margin-left: 10px;
+            font-weight: bold;
+            color: #FF69B4;
+        }
+
+        .feedback-time {
+            font-size: 12px;
+            color: #bbb;
+        }
+
+        .stars {
+            margin-top: 5px;
+            color: #FF69B4;
+            font-size: 18px;
+        }
+
+        .account-used {
+            margin-top: 5px;
+        }
+
+        .account-used img {
+            width: 20px;
+            height: 20px;
+            vertical-align: middle;
+        }
+
+        .feedback-text {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #555;
+            border-radius: 5px;
+            color: white;
+        }
+
+        /* Navigation Buttons */
+        .carousel-nav {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+
+        .carousel-nav button {
+            background-color: rgba(255, 105, 180, 0.7);
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            color: white;
+            border-radius: 50%;
+            transition: background-color 0.3s ease;
+        }
+
+        .carousel-nav button:hover {
+            background-color: rgba(255, 105, 180, 1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .carousel-container {
+                max-width: 100%;
+                padding: 0 10px;
+            }
+
+            .feedback-container {
+                padding: 10px;
+            }
+
+            .profile-picture {
+                width: 40px;
+                height: 40px;
+            }
+
+            .user-name {
+                font-size: 14px;
+            }
+
+            .stars {
+                font-size: 16px;
+            }
+
+            .account-used img {
+                width: 18px;
+                height: 18px;
+            }
+
+            .feedback-text {
+                font-size: 14px;
+            }
+
+            .carousel-nav button {
+                padding: 8px;
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .profile-picture {
+                width: 35px;
+                height: 35px;
+            }
+
+            .user-name {
+                font-size: 12px;
+            }
+
+            .stars {
+                font-size: 14px;
+            }
+
+            .account-used img {
+                width: 16px;
+                height: 16px;
+            }
+
+            .feedback-text {
+                font-size: 12px;
+            }
+
+            .carousel-nav button {
+                padding: 6px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="carousel-container">
+        <div class="carousel-inner">
+            <div class="feedback-container">
+                <div class="feedback-header">
+                    <div class="user-info">
+                        <div class="profile-picture">
+                            <img src="amazing.jpg" alt="Profile Picture">
+                        </div>
+                        <div class="user-name">John Doe</div>
+                        
+                    </div>
+                    <div class="feedback-time">5 minutes ago</div>
+                </div>
+                <div class="stars">★★★★☆</div>
+                <div class="account-used">
+                    <img src="facebook-icon.png" alt="Facebook">
+                </div>
+                <div class="feedback-content">
+                    <div class="feedback-text">This was an amazing experience! Highly recommend.</div>
+                </div>
+            </div>
+
+            <!-- Additional feedback items -->
+            <div class="feedback-container">
+                <div class="feedback-header">
+                    <div class="user-info">
+                        <div class="profile-picture">
+                            <img src="profile2.jpg" alt="Profile Picture">
+                        </div>
+                        <div class="user-name">Jane Smith</div>
+                    </div>
+                    <div class="feedback-time">10 minutes ago</div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <div class="account-used">
+                    <img src="instagram-icon.png" alt="Instagram">
+                </div>
+                <div class="feedback-content">
+                    <div class="feedback-text">Great service! Will definitely come back again.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carousel Navigation Buttons -->
+        <div class="carousel-nav">
+            <button id="prev-btn">&lt;</button>
+            <button id="next-btn">&gt;</button>
+        </div>
+    </div>
+
+    <script>
+        const carouselInner = document.querySelector('.carousel-inner');
+        const feedbackContainers = document.querySelectorAll('.feedback-container');
+        let currentIndex = 0;
+
+        document.getElementById('next-btn').addEventListener('click', () => {
+            if (currentIndex < feedbackContainers.length - 1) {
+                currentIndex++;
+            } else {
+                currentIndex = 0; // Loop back to the first item
+            }
+            updateCarousel();
+        });
+
+        document.getElementById('prev-btn').addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+            } else {
+                currentIndex = feedbackContainers.length - 1; // Loop to the last item
+            }
+            updateCarousel();
+        });
+
+        function updateCarousel() {
+            const offset = -currentIndex * 100; // Calculate the offset for the current item
+            carouselInner.style.transform = `translateX(${offset}%)`;
+        }
+    </script>
+</body>
+</html>

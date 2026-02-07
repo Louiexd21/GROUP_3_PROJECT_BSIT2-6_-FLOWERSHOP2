@@ -1,0 +1,186 @@
+body {
+    background-color: #fde2e4;
+}
+
+.text-pink {
+    color: #fb6b92;
+    font-weight: bolder;
+}
+
+.text-blue {
+    color: #4682b4;
+}
+
+.bg-light-blue {
+    background-color: #e6f0fa;
+}
+
+.table-custom {
+    margin-top: 10%;
+    border: solid 2px #f3abb6;
+    background-color: #ffeef3;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+td, th {
+    font-size: 18px;
+    vertical-align: middle;
+    border: none;
+}
+
+.name th {
+    background-color: #fb6b92;
+}
+
+.img-thumbnail {
+    max-width: 100px;
+    border-radius: 10px;
+    border: 2px solid #f3abb6;
+}
+
+.card-custom {
+    margin-top: 20%;
+    border-radius: 10px;
+    border: solid 2px #f3abb6;
+    background-color: #ffeef3;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.btn-adjust {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ffb6c1;
+    color: #ffffff;
+    background-color: #ffb6c1;
+    font-weight: bolder;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-adjust:hover {
+    background-color: #ffffff;
+    color: #ffb6c1;
+}
+
+.qty {
+    width: 50px;
+    text-align: center;
+    border: 1px solid #ffb6c1;
+    color: #fb6b92;
+    height: 35px;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+.btn-primary.bg-blue {
+    background-color: #4682b4;
+    border-color: #4682b4;
+}
+
+.btn-primary.bg-blue:hover {
+    background-color: #4169e1;
+    border-color: #4169e1;
+}
+
+.btn-primary {
+    background-color: #ff69b4;
+    border-color: #ff69b4;
+    border-radius: 10px;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #ff4c91;
+    border-color: #ff4c91;
+}
+
+.summary-item {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333; 
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 3px 7px 1px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(to left, cyan, pink);
+}
+
+.navbar-brand {
+    flex: 0 1 auto;
+}
+
+.navbar-brand img {
+    width: 90px;
+}
+
+.nav-item a {
+    font-size: 25px;
+}
+
+.fa {
+  font-size: 25px;
+  margin-top: 7px;
+}
+
+.nav-item a:hover {
+    color: #ff69b4 !important;
+    font-weight: bold;
+}
+
+.nav-item .fa:hover {
+    color: #ff69b4 !important;
+}
+
+/* Right alignment of nav items */
+@media (min-width: 992px) {
+    .navbar-nav {
+        margin-left: auto;
+        margin-right: 0;
+    }
+}
+
+/* Center items in toggle mode */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        text-align: center;
+        padding: 1px 0; 
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        margin: 0;
+    }
+
+    .navbar-nav .nav-item {
+        margin: -5px 0; 
+    }
+
+    .navbar-nav .nav-item:last-child {
+        margin-bottom: 4px;
+    }
+
+    .btn {
+        margin: 2px 0; 
+    }
+}
+
+/* Responsive design for the cart summary */
+@media (max-width: 991px) {
+    .card-custom {
+        margin-top: 20px;
+        border-radius: 10px;
+    }
+    
+    .table-custom {
+        margin-top: 20%;
+    }
+}

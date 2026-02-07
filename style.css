@@ -1,0 +1,86 @@
+
+#testimonials {
+    width: 90%;
+    max-width: 1500px;
+    height: 50vh;
+    margin: auto;
+    margin-bottom: 18rem;
+}
+.testimonial-heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.testimonial-heading span {
+    font-size: 15px;
+    color: #252525;
+}
+.testimonial-heading h4 {
+    font-size: 30px;
+    color: #555;
+}
+.testimonial-slider {
+    width: 100%;
+}
+.testimonial-box {
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+    padding: 25px;
+    margin: 20px;
+    width: 350px;
+    border-radius: 12px;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 10px;
+}
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.name-user {
+    display: flex;
+    flex-direction: column;
+}
+.name-user strong {
+    font-size: 30px;
+    color: #333;
+}
+.name-user span {
+    font-size: 20px;
+    color: #777;
+}
+.reviews {
+    color: #f9d71c;
+    margin-left: auto;
+}
+.client-comment p {
+    font-size: 20px;
+    color: #555;
+    margin-top: 10px;
+}
+.slick-dots {
+    text-align: center;
+    margin-top: 20px;
+}
+.slick-dots li button:before {
+    font-size: 15px;
+    color: #333;
+    opacity: 0.75;
+}
+.slick-dots li.slick-active button:before {
+    color: #555;
+    opacity: 1;
+}
+
+.reviews i {
+  font-size: 25px;
+}

@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+h1{
+    font-family: Poppins;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+.table-container {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+    background-color: #ffeef2;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #ffccd5;
+    color: #333;
+}
+
+tr:nth-child(even) {
+    background-color: #fff0f3;
+}
+
+tr:hover {
+    background-color: #ffe5ec;
+}
+
+td {
+    color: #555;
+}
+
+h2 {
+    text-align: center;
+    color: #e57373;
+}

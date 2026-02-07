@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@400;500;700&family=Poppins:wght@300;400;500&display=swap');
+
+:root{
+    --lg-font: 'Kaisei Tokumin', serif;
+    --sm-font: 'Poppins', sans-serif;
+    --pink: #e5345b;
+}
+
+body {
+    background: url(../login/login.jpg) center/cover no-repeat;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: sans-serif;
+}
+
+.main {
+    width: 380px;
+    height: 780px;
+    background-color: #f07579;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 5px 30px 50px black;
+}
+
+#chk {
+    display: none;
+}
+
+.signup {
+    position: relative;
+    width: 100%;
+    height: 110%;
+}
+
+.headl label {
+    color: white;
+    font-size: 35px;
+    justify-content: center;
+    display: flex;
+    margin: 45px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s ease-in-out;
+    margin-bottom: 45px;
+}
+
+.heads label {
+    color: white;
+    font-size: 35px;
+    justify-content: center;
+    display: flex;
+    margin: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s ease-in-out;
+    margin-bottom: 35px;
+}
+
+label {
+  margin-left: 35px;
+  font-size: 18px;
+}
+
+input:focus::placeholder {
+    color: transparent;
+}
+
+input {
+    width: 80%;
+    height: 45px;
+    background: white;
+    justify-content: center;
+    display: flex;
+    margin: 1px auto;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+}
+
+.log button {
+    width: 80%;
+    height: 40px;
+    margin: 10px auto;
+    justify-content: center;
+    display: block;
+    color: white;
+    background: #5e80bd;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 18px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    transition: .3s ease-in;
+    cursor: pointer;
+    box-shadow: 2px 8px 15px black;
+}
+
+.log button:hover {
+    background: #88abd3;
+}
+
+.login {
+    height: 600px;
+    background: #eee;
+    border-radius: 60% / 15%;
+    transform: translateY(-180px);
+    transition: .8s ease-in-out;
+}
+
+.headl label {
+    color: #ce3536;
+    transform: scale(.6);
+    padding: 25px;
+}
+.login p {
+    text-align: center;
+    padding: 20px;
+}
+
+#chk:checked ~ .login {
+    transform: translateY(-793px);
+    height: 1000px;
+}
+
+#chk:checked ~ .login label {
+    transform: scale(.8);
+}
+
+#chk:checked ~ .signup label {
+    transform: scale(.3);
+}

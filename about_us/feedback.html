@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <style>
+        body {
+            background-image:url('pink.jpg');">
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        /* Style for the circular profile picture */
+        .profile-picture {
+            width: 50px;  /* Width of the image */
+            height: 50px; /* Height of the image */
+            border-radius: 50%; /* Circular shape */
+            overflow: hidden;
+            border: 2px solid #FF69B4; /* Optional: Pink border */
+        }
+
+        .profile-picture img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures the image covers the circle without distortion */
+        }
+
+        /* Styling for the feedback form */
+        .feedback-form {
+            max-width: 400px;
+            margin: 50px auto;
+            background-color: #ffffff; /* White background for the form */
+            color: white;
+            border: 1px solid #FF69B4; /* Pink border */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(255, 105, 180, 0.5);
+        }
+
+        .feedback-form h2 {
+            margin-top: 0;
+            color: #FF69B4; /* Pink color for the heading */
+            text-align: center;
+        }
+
+        .stars {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 15px;
+            direction: rtl; /* Reverses the order of the stars */
+        }
+
+        .stars input[type="radio"] {
+            display: none;
+        }
+
+        .stars label {
+            cursor: pointer;
+            font-size: 24px;
+            color: #666;
+            transition: color 0.3s ease;
+        }
+
+        .stars input[type="radio"]:checked ~ label {
+            color: #FF69B4; /* Pink color when selected */
+        }
+
+        .stars input[type="radio"]:checked ~ label {
+            color: #FF69B4; /* Pink color when selected */
+        }
+
+        .stars input[type="radio"]:checked ~ label {
+            color: #FF69B4; /* Pink color when selected */
+        }
+
+        .stars label:hover,
+        .stars label:hover ~ label {
+            color: #FF69B4;
+        }
+
+        textarea {
+            width: 95%;
+            height: 100px;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #FF69B4;
+            background-color: white;
+            color: black;
+            resize: none;
+        }
+
+        input[type="file"] {
+            margin-bottom: 10px;
+            width: 100%;
+            padding: 5px;
+            border-radius: 5px;
+            border: 1px solid #FF69B4;
+            background-color: #ffffff;
+            color: black;
+        }
+
+        .cancel-btn, .post-btn {
+            background-color: #FF69B4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            display: inline-block;
+            width: 48%;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .cancel-btn:hover, .post-btn:hover {
+            background-color: #FF1493; /* A darker pink on hover */
+        }
+
+        .post-btn {
+            float: right;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-picture">
+        <img src="amazing.jpg" alt="Profile Picture">
+    </div>
+    
+    <div class="feedback-form">
+        <h2>Rate Your Experience</h2>
+
+        <div class="stars">
+            <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+            <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+            <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+            <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+            <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+        </div>
+
+        <textarea placeholder="Write your review here..."></textarea>
+
+        <input type="file" accept="image/*">
+
+        <button class="cancel-btn">Cancel</button>
+        <button class="post-btn">Post</button>
+    </div>
+</body>
+</html>

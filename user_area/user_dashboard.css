@@ -1,0 +1,67 @@
+:root{
+    --lg-font: 'Kaisei Tokumin', serif;
+    --sm-font: 'Poppins', sans-serif;
+    --pink: #e5345b;
+}
+body{
+    background-color: #eee;
+    font-family: var(--sm-font);
+    font-family: var(--lg-font);
+}
+#side-nav{
+    background-color: var(--pink);
+    min-width: 250px;
+    max-width: 250px;
+    transition: all .5s;
+    font-size: 1.2rem;
+}
+.content{
+    min-height: 100vh;
+    width: 100%;
+}
+.h-color{
+    background: #eee;
+}
+.side-bar li.active{
+    background: #eee;
+    border-radius: 8px;
+}
+.side-bar li.active a, .side-bar li.active a:hover{
+    color: var(--pink);
+}
+.side-bar li a{
+    color: #fff;
+}
+.section-content {
+    display: none;
+}
+.section-content.active {
+    display: block;
+}
+@media(max-width: 767px){
+    #side-nav{
+        margin-left: -250px;
+        position: fixed;
+        min-height: 100vh;
+        z-index: 1; 
+    }
+    #side-nav.active{
+        margin-left: 0;
+    }
+}
+body {
+    background-color: #f8f9fa;
+}
+
+.table {
+    margin-top: 20px;
+}
+
+.card {
+    margin-top: 20px;
+}
+
+.card-body h4 {
+    font-weight: bold;
+}
+
